@@ -3,8 +3,12 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { FAQAccordion } from '@/components/faq-accordion';
 import { SectionHeading } from '@/components/section-heading';
-import { getCourseBySlug } from '@/data/courses';
+import { courses, getCourseBySlug } from '@/data/courses';
 import { formatPrice } from '@/lib/utils';
+
+export function generateStaticParams() {
+  return courses.map((course) => ({ slug: course.slug }));
+}
 
 export default function CourseDetailsPage({ params }: { params: { slug: string } }) {
   const course = getCourseBySlug(params.slug);

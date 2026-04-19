@@ -14,16 +14,16 @@ const securityHeaders = [
   },
   {
     key: 'Permissions-Policy',
-    value: 'camera=(), microphone=(), geolocation=()'
+    value: 'camera=(), microphone=(), geolocation=()',
   },
   {
     key: 'Content-Security-Policy',
-    value: "default-src 'self'; img-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self' https://qiyas.sa https://www.genspark.ai https://t.me; frame-src https://www.youtube.com;"
-  }
+    value:
+      "default-src 'self'; img-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self' https://qiyas.sa https://www.genspark.ai https://t.me; frame-src https://www.youtube.com;",
+  },
 ];
 
 const nextConfig = {
-  output: 'export',
   images: {
     unoptimized: true,
   },
